@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤭</title>
+<style>
+body{
+text-align:center;
+font-family:sans-serif;
+margin-top:80px;
+}
+button{
+padding:15px 25px;
+font-size:20px;
+margin:10px;
+}
+#no{
+position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>А ты меня любишь? 🤭</h1>
+
+<button onclick="alert('Я тебя тоже ❤️')">ДА</button>
+<button id="no">НЕТ</button>
+
+<script>
+const noBtn=document.getElementById("no");
+
+noBtn.addEventListener("touchstart",move);
+noBtn.addEventListener("mouseover",move);
+
+function move(){
+noBtn.style.top=Math.random()*500+"px";
+noBtn.style.left=Math.random()*300+"px";
+}
+</script>
+
+</body>
+</html>
